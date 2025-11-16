@@ -1,0 +1,388 @@
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marcenaria Carlinhos</title>
+    <link rel="icon" type="image/x-icon" href="imagem/construtor.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+      h1,h2,h3 { font-family: 'Playfair Display', serif; }
+      /* Pequenas customizações adicionais */
+      .card-hover:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(0,0,0,0.12); }
+
+
+       /* Efeito hover laranja personalizado */
+  .card-hover:hover {
+    background-color: #d6720a;
+    color: white;
+    transform: translateY(-4px);
+  }
+
+  .card-hover:hover i {
+    color: white !important;
+  }
+
+  .card-hover:hover h4 {
+    color: white;
+  }
+
+  .card-hover:hover p {
+    color: #fff;
+  }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-white/80 backdrop-blur-sm sticky top-0 z-40 shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a href="#" class="flex items-center space-x-3">
+         <div class="w-10 h-10 rounded flex items-center justify-center bg-amber-700">
+  <img src="imagem/martelo.png" class="w-6 h-6 object-contain" />
+</div>
+
+          <h1 class="text-xl font-bold text-amber-700">Marcenaria Carlinhos</h1>
+        </a>
+
+        <nav class="hidden md:flex items-center space-x-6 text-gray-700">
+          <a href="#servicos" class="hover:text-amber-700 transition flex items-center gap-2">
+            <i data-lucide="hammer" class="w-5 h-5 text-amber-600"></i>
+            <span>Serviços</span>
+          </a>
+          <a href="#sobre" class="hover:text-amber-700 transition flex items-center gap-2">
+            <i data-lucide="info" class="w-5 h-5 text-amber-600"></i>
+            <span>Sobre</span>
+          </a>
+          <a href="#galeria" class="hover:text-amber-700 transition flex items-center gap-2">
+            <i data-lucide="image" class="w-5 h-5 text-amber-600"></i>
+            <span>Galeria</span>
+          </a>
+          <a href="#contato" class="hover:text-amber-700 transition flex items-center gap-2">
+            <i data-lucide="mail" class="w-5 h-5 text-amber-600"></i>
+            <span>Contato</span>
+          </a>
+        </nav>
+
+        <div class="hidden md:flex items-center">
+          <div class="flex items-center space-x-2 text-sm bg-amber-600 text-white px-3 py-2 rounded shadow" role="text" aria-label="Telefone (11) 99999-9999">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span>(21) 9841-80713</span>
+          </div>
+        </div>
+
+        <button id="menu-btn" class="md:hidden text-amber-700">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="md:hidden hidden px-4 pb-4 space-y-2">
+        <a href="#servicos" class="block py-2 border-b flex items-center gap-2">
+          <i data-lucide="hammer" class="w-5 h-5 text-amber-600"></i>
+          <span>Serviços</span>
+        </a>
+        <a href="#sobre" class="block py-2 border-b flex items-center gap-2">
+          <i data-lucide="info" class="w-5 h-5 text-amber-600"></i>
+          <span>Sobre</span>
+        </a>
+        <a href="#galeria" class="block py-2 border-b flex items-center gap-2">
+          <i data-lucide="image" class="w-5 h-5 text-amber-600"></i>
+          <span>Galeria</span>
+        </a>
+        <a href="#contato" class="block py-2 flex items-center gap-2">
+          <i data-lucide="mail" class="w-5 h-5 text-amber-600"></i>
+          <span>Contato</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative bg-cover bg-center h-[520px]" style="background-image: url('imagem/foto.png');">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/40 to-black/50 flex items-center">
+        <div class="max-w-4xl mx-auto px-6 text-white text-center">
+          <h2 class="text-4xl md:text-5xl font-bold leading-tight">Transformamos madeira em arte</h2>
+          <p class="mt-4 text-lg md:text-xl text-gray-100/90">Móveis planejados, restauração e peças decorativas com acabamento impecável.</p>
+          <div class="mt-8 flex justify-center gap-4">
+            <a href="#contato" class="bg-amber-600 hover:bg-amber-500 px-6 py-3 rounded-md text-white font-semibold shadow-lg transition transform hover:-translate-y-1">Solicitar orçamento</a>
+            <a href="#galeria" class="bg-amber-600 hover:bg-amber-500 px-6 py-3 rounded-md text-white font-semibold shadow-lg transition transform hover:-translate-y-1">Ver projetos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+<section id="servicos" class="max-w-6xl mx-auto py-16 px-6">
+  <h3 class="text-3xl font-bold mb-8 text-center">Nossos Serviços</h3>
+  <div class="grid md:grid-cols-3 gap-8">
+    <div class="bg-white p-6 rounded-lg shadow card-hover transition-transform duration-300">
+      <div class="flex items-center justify-between">
+        <h4 class="text-xl font-semibold">Móveis Planejados</h4>
+        <i data-lucide="layout" class="w-6 h-6 text-amber-600"></i>
+      </div>
+      <p class="mt-3 text-gray-600">
+        Cozinhas, quartos e closets com design otimizado e materiais de qualidade.
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded-lg shadow card-hover transition-transform duration-300">
+      <div class="flex items-center justify-between">
+        <h4 class="text-xl font-semibold">Restauro</h4>
+        <i data-lucide="refresh-cw" class="w-6 h-6 text-amber-600"></i>
+      </div>
+      <p class="mt-3 text-gray-600">
+        Recuperação e valorização de móveis antigos com técnicas artesanais.
+      </p>
+    </div>
+
+    <div class="bg-white p-6 rounded-lg shadow card-hover transition-transform duration-300">
+      <div class="flex items-center justify-between">
+        <h4 class="text-xl font-semibold">Peças Decorativas</h4>
+        <i data-lucide="gift" class="w-6 h-6 text-amber-600"></i>
+      </div>
+      <p class="mt-3 text-gray-600">
+        Peças únicas para dar personalidade a qualquer ambiente.
+      </p>
+    </div>
+  </div>
+</section>
+
+    <!-- Botão para restaurar visão completa (aparece apenas em mobile quando filtrado) -->
+    <button id="restoreBtn" class="hidden md:hidden fixed bottom-6 right-4 bg-amber-600 text-white px-4 py-2 rounded shadow">Mostrar tudo</button>
+
+    <!-- Sobre -->
+    <section id="sobre" class="bg-white py-12">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h3 class="text-3xl font-bold mb-4">Sobre Nós</h3>
+        <p class="text-justify">Há mais de 20 anos transformamos madeira em personalidade, criando móveis sob medida que unem tradição artesanal e tecnologias modernas.
+Nossa marcenaria nasceu do compromisso com a qualidade: cada peça é produzida com cuidado, precisão e respeito ao material, garantindo durabilidade, beleza e funcionalidade.
+Valorizamos detalhes, acabamento de alto padrão e design inteligente — sempre adaptado ao estilo e necessidade de cada cliente. Aqui, cada projeto é único porque cada pessoa também é</p>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria" class="max-w-6xl mx-auto py-16 px-6">
+      <div class="flex items-center justify-center gap-3 mb-8">
+        <i data-lucide="image" class="w-6 h-6 text-amber-600"></i>
+        <h3 class="text-3xl font-bold text-center">Galeria de Projetos</h3>
+      </div>
+
+      <!-- Carrossel -->
+      <div id="carousel" class="relative max-w-4xl mx-auto">
+        <div class="overflow-hidden rounded-lg shadow-lg relative bg-gray-50">
+            <div id="carousel-track" class="flex transition-transform duration-500">
+              <div class="w-full flex-shrink-0 relative">
+                <img src="imagem/car1.jpg" class="w-full h-80 md:h-96 object-cover" loading="lazy" />
+                <div class="absolute left-4  px-3 py-1 rounded"></div>
+              </div>
+              <div class="w-full flex-shrink-0 relative">
+                <img src="imagem/car2.jpg"  class="w-full h-80 md:h-96 object-cover" loading="lazy" />
+                <div class="absolute left-4   px-3 py-1 rounded"></div>
+              </div>
+              <div class="w-full flex-shrink-0 relative">
+                <img src="imagem/car3.jpg"  class="w-full h-80 md:h-96 object-cover" loading="lazy" />
+                <div class="absolute left-4  px-3 py-1 rounded"></div>
+              </div>
+            </div>
+          </div>
+
+        <!-- Controls -->
+        <button id="prevBtn" aria-label="Anterior" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white p-2 rounded-full shadow">
+          <i data-lucide="chevron-left" class="w-5 h-5"></i>
+        </button>
+        <button id="nextBtn" aria-label="Próximo" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white p-2 rounded-full shadow">
+          <i data-lucide="chevron-right" class="w-5 h-5"></i>
+        </button>
+
+        <!-- Dots -->
+        <div id="carousel-dots" class="flex justify-center gap-2 mt-4"></div>
+      </div>
+    </section>
+    <!-- Galeria Extra de Fotos -->
+<section class="max-w-6xl mx-auto px-6 mt-12">
+  <h3 class="text-2xl font-bold mb-6 text-center">Clientes satisfeitos</h3>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+
+    <!-- Exemplo – substitua pelos seus arquivos -->
+    <img src="imagem/proj4.jpg" title="cozinha"
+         class="w-full h-48 object-cover rounded-lg shadow hover:scale-105 transition-transform duration-300">
+
+    <img src="imagem/proj5.jpg" title="escritório" alt="Projeto 5"
+         class="w-full h-48 object-cover rounded-lg shadow hover:scale-105 transition-transform duration-300">
+
+    <img src="imagem/proj6.jpg" title="croset"
+         class="w-full h-48 object-cover rounded-lg shadow hover:scale-105 transition-transform duration-300">
+
+    <img src="imagem/proj7.png" title="mesinha"
+         class="w-full h-48 object-cover rounded-lg shadow hover:scale-105 transition-transform duration-300">
+  </div>
+</section>
+
+
+    <!-- Depoimentos -->
+    <section class="bg-gray-50 py-16 px-6">
+      <div class="max-w-5xl mx-auto">
+        <h3 class="text-3xl font-bold mb-8 text-center">Depoimentos</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white p-6 rounded shadow">
+            <p class="italic">“Fiquei impressionado com a qualidade e o cuidado nos detalhes. Recomendo demais!”</p>
+            <p class="mt-4 font-semibold text-amber-700">— Ana Paula, RJ</p>
+          </div>
+          <div class="bg-white p-6 rounded shadow">
+            <p class="italic">“Meu móvel planejado ficou perfeito. Atendimento excelente!”</p>
+            <p class="mt-4 font-semibold text-amber-700">— Carlos Henrique, RJ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section id="contato" class="max-w-3xl mx-auto py-16 px-6 text-center">
+  <h3 class="text-3xl font-bold mb-8">Fale Conosco</h3>
+
+  <a href="https://api.whatsapp.com/send?phone=5521984180713&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento"
+     target="_blank"
+     class="inline-flex items-center gap-3 px-6 py-4 rounded text-white text-sm font-semibold shadow-lg hover:opacity-90 transition"
+     style="background-color:#d6720a;">
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         viewBox="0 0 24 24"
+         class="w-6 h-6"
+         fill="currentColor"
+         aria-hidden="true">
+      <path d="M20.52 3.48A11.94 11.94 0 0012 0C5.373 0 0 5.373 0 12c0 2.116.554 4.09 1.606 5.846L0 24l6.348-1.583A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12 0-3.215-1.251-6.212-3.48-8.52zM12 21.5c-1.87 0-3.692-.5-5.3-1.444l-.38-.22-3.78.94.954-3.684-.24-.39A9.5 9.5 0 0112 2.5c5.246 0 9.5 4.254 9.5 9.5S17.246 21.5 12 21.5zM16.1 14.59c-.28-.14-1.66-.82-1.92-.91-.26-.09-.45-.14-.64.14-.19.28-.74.91-.9 1.1-.16.19-.32.21-.6.07-.28-.14-1.18-.43-2.25-1.38-.83-.74-1.39-1.65-1.55-1.93-.16-.28-.017-.43.124-.57.13-.13.28-.32.42-.48.14-.16.19-.28.28-.47.09-.19.05-.36-.02-.5-.07-.14-.64-1.54-.88-2.12-.23-.55-.47-.48-.64-.49-.16-.01-.34-.01-.52-.01s-.48.07-.73.36c-.25.28-.96.94-.96 2.29 0 1.35.98 2.66 1.12 2.84.14.19 1.93 3.02 4.67 4.23 1.3.56 2.32.89 3.12 1.14.95.3 1.82.26 2.5.16.76-.12 1.66-.68 1.89-1.33.23-.65.23-1.2.16-1.33-.07-.13-.26-.19-.54-.33z"/>
+    </svg>
+
+    Conversar no WhatsApp
+  </a>
+</section>
+
+    <!-- Footer -->
+    <footer class="bg-amber-700 text-white text-center py-6">
+      <div class="max-w-7xl mx-auto px-4">
+        <p>&copy;Dev Alexandre - 2025 Marcenaria Carlinhos. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+    <!-- Scripts -->
+    <script>
+      // Menu mobile
+      const menuBtn = document.getElementById('menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+      // Carrossel simples
+      (function() {
+        const track = document.getElementById('carousel-track');
+        const slides = track.children;
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dotsWrap = document.getElementById('carousel-dots');
+        let index = 0;
+        const total = slides.length;
+        let interval = null;
+
+        function goTo(i) {
+          index = (i + total) % total;
+          track.style.transform = `translateX(-${index * 100}%)`;
+          updateDots();
+        }
+
+        function next() { goTo(index + 1); }
+        function prev() { goTo(index - 1); }
+
+        // Dots
+        for (let i = 0; i < total; i++) {
+          const d = document.createElement('button');
+          d.className = 'w-3 h-3 rounded-full bg-gray-300';
+          d.setAttribute('aria-label', 'Ir para slide ' + (i+1));
+          d.addEventListener('click', () => { goTo(i); resetAuto(); });
+          dotsWrap.appendChild(d);
+        }
+
+        function updateDots() {
+          Array.from(dotsWrap.children).forEach((btn, i) => {
+            btn.classList.toggle('bg-amber-600', i === index);
+            btn.classList.toggle('bg-gray-300', i !== index);
+          });
+        }
+
+        prevBtn.addEventListener('click', () => { prev(); resetAuto(); });
+        nextBtn.addEventListener('click', () => { next(); resetAuto(); });
+
+        function startAuto() { interval = setInterval(next, 4000); }
+        function resetAuto() { clearInterval(interval); startAuto(); }
+
+        // Start
+        goTo(0);
+        startAuto();
+      })();
+
+        // Melhorias mobile: quando clicar num item do menu mobile, mostrar somente a seção selecionada
+        (function() {
+          const mobileLinks = document.querySelectorAll('#mobile-menu a');
+          const sections = ['servicos','sobre','galeria','contato'];
+          const restoreBtn = document.getElementById('restoreBtn');
+
+          function showOnly(id) {
+            // só aplicar em telas pequenas
+            if (window.innerWidth >= 768) return;
+            sections.forEach(sid => {
+              const el = document.getElementById(sid);
+              if (!el) return;
+              if (sid === id) {
+                el.classList.remove('hidden');
+              } else {
+                el.classList.add('hidden');
+              }
+            });
+            // mostrar botão de restaurar (apenas em mobile)
+            restoreBtn.classList.remove('hidden');
+            // fechar menu
+            mobileMenu.classList.add('hidden');
+            // rolar até a seção exibida
+            const target = document.getElementById(id);
+            if (target) {
+              const y = target.getBoundingClientRect().top + window.scrollY - 70;
+              window.scrollTo({ top: y, behavior: 'smooth' });
+            }
+          }
+
+          function restoreAll() {
+            sections.forEach(sid => {
+              const el = document.getElementById(sid);
+              if (!el) return;
+              el.classList.remove('hidden');
+            });
+            restoreBtn.classList.add('hidden');
+          }
+
+          mobileLinks.forEach(a => {
+            a.addEventListener('click', (e) => {
+              // se for âncora para seção, interceptar no mobile
+              const href = a.getAttribute('href');
+              if (!href || !href.startsWith('#')) return;
+              const id = href.slice(1);
+              if (window.innerWidth < 768) {
+                e.preventDefault();
+                showOnly(id);
+              }
+            });
+          });
+
+          restoreBtn.addEventListener('click', restoreAll);
+
+          // esconder restoreBtn ao redimensionar para desktop
+          window.addEventListener('resize', () => {
+            if (window.innerWidth >= 768) {
+              restoreBtn.classList.add('hidden');
+              // garantir que todas as seções estejam visíveis em desktop
+              sections.forEach(sid => {
+                const el = document.getElementById(sid);
+                if (el) el.classList.remove('hidden');
+              });
+            }
+          });
+        })();
+    </script>
+    <script>lucide.createIcons();</script>
+  </body>
